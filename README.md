@@ -1,4 +1,4 @@
-# 🔧 Predictive Maintenance — Sol2
+# 🔧 Predictive Maintenance — Local Outlier Factor
 
 ระบบวิเคราะห์สัญญาณสั่นสะเทือน (Vibration Waveform) จากเครื่องจักรในโรงงาน เพื่อตรวจจับความผิดปกติ (Anomaly Detection) และประเมินระดับความเสี่ยง (Health Assessment) โดยใช้เทคนิค **STFT + Robust Statistics + Local Outlier Factor (LOF)**
 
@@ -69,7 +69,7 @@
 ```
 Predictive Maintenance/
 ├── Data/                          ← ไฟล์ Waveform ดิบ (.txt) จากเครื่องวัด
-└── Sol2/
+└── Local Outlier Factor/
     ├── config.py                  ← ค่าพารามิเตอร์ (STFT, LOF, Health thresholds)
     ├── load_data.py               ← อ่านและ parse ไฟล์ .txt
     ├── feature_engineering.py     ← สกัด STFT + Robust features
@@ -97,11 +97,11 @@ pip install numpy pandas scipy matplotlib scikit-learn
 ```
 
 ### 2. วาง Data files
-นำไฟล์ waveform `.txt` ไปไว้ใน folder `../Data/` (อยู่ระดับเดียวกับ `Sol2/`)
+นำไฟล์ waveform `.txt` ไปไว้ใน folder `../Data/` (อยู่ระดับเดียวกับ `Local Outlier Factor/`)
 
 ### 3. รัน Pipeline
 ```bash
-cd Sol2
+cd Local Outlier Factor
 python analyze.py
 ```
 
@@ -114,7 +114,7 @@ python analyze.py
 [5/5] Generating plots...
 
 =======================================================
-SOL2 PIPELINE COMPLETE  (STFT + Local Outlier Factor)
+Local Outlier Factor PIPELINE COMPLETE  (STFT + Local Outlier Factor)
 =======================================================
   Files processed  : 9
   Assets found     : 4
@@ -133,7 +133,7 @@ SOL2 PIPELINE COMPLETE  (STFT + Local Outlier Factor)
 
 ## 📊 Output — ผลลัพธ์ที่ได้
 
-ไฟล์ผลลัพธ์ทั้งหมดอยู่ใน **`Sol2/outputs/`**
+ไฟล์ผลลัพธ์ทั้งหมดอยู่ใน **`Local Outlier Factor/outputs/`**
 
 ### ไฟล์ CSV
 
